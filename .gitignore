@@ -1,0 +1,39 @@
+# ============================================================
+#  VIATOROVI PROPRIETARNI PODACI — NIKAD NE SMIJU NA GIT
+# ============================================================
+*.xlsx
+*.xls
+UGOVORI*
+Servisi*
+# slike / screenshotovi (mogu sadržavati interne podatke)
+*.jpeg
+*.jpg
+*.png
+*.gif
+
+# ============================================================
+#  Interni materijali (prezentacije, priprema, radni dokumenti)
+# ============================================================
+PREZA_*.md
+PITANJA_PRIPREMA.md
+DIGITAL_TWIN_DOKUMENTACIJA.md
+PROJEKT_VODIC.md
+TWIN_README.md
+*.html
+
+# ============================================================
+#  Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# ============================================================
+#  IZNIMKA: javni Eurostat/DZS podaci SU dopušteni
+# ============================================================
+!data/dzs/
+!data/dzs/*.csv
