@@ -26,7 +26,7 @@ ARCHETYPE_FEATURES = [
 ]
 
 # Simulator
-DEFAULT_N_RUNS = 200
+DEFAULT_N_RUNS = 1000
 MAX_ACTIVE_CONTRACTS_PER_AGENT = 60   # tvrdi cap (CLIENT-086 ima 91 — ostavi malo zracne pute)
 CHURN_THRESHOLD_MONTHS = 18           # >18 mj bez aktivnosti -> churn flag
 

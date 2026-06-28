@@ -68,6 +68,19 @@ potpisuju u serijama pa istječu u serijama) — to nijedan mjesečni model ne m
 tempirati. Model je **kalibriran i točan na kvartalnoj/godišnjoj razini**, što je
 relevantna rezolucija za planiranje flote i budžeta.
 
+#### Konvergencija: 200 vs 1000 Monte Carlo prolaza
+
+Default broj prolaza je **1000**. Usporedba s 200 prolaza pokazuje da je razlika
+zanemariva — rezultati su konvergirali, tj. nisu artefakt premalog broja simulacija:
+
+| Metrika | 200 prolaza | 1000 prolaza |
+|---|---|---|
+| Kvartalni MAPE | 20.9 % | 21.3 % |
+| Kvartalni coverage | 83 % | 83 % |
+| Kumulativna greška (17 mj) | 9.7 % | 9.6 % |
+
+Razlike su unutar granica nasumičnog šuma — zaključci su stabilni neovisno o broju prolaza.
+
 ### Arhetipovi klijenata (K-means, 5 grupa)
 
 `B2B Fleet Rotator` · `Utility Operator` · `Premium Single-Shot` ·

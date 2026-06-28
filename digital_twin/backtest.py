@@ -77,7 +77,7 @@ def aggregate_metrics(report: "BacktestReport", actual: pd.Series) -> dict:
 
 def run_backtest(
     cutoff: pd.Period | str = DEFAULT_CUTOFF,
-    n_runs: int = 100,
+    n_runs: int = 1000,
     horizon: int = 12,
 ) -> BacktestReport:
     cutoff = pd.Period(cutoff, freq="M") if isinstance(cutoff, str) else cutoff
@@ -139,7 +139,7 @@ def run_backtest(
 
 
 if __name__ == "__main__":
-    rep = run_backtest(cutoff="2024-12", n_runs=200, horizon=17)
+    rep = run_backtest(cutoff="2024-12", n_runs=1000, horizon=17)
     df = load_enriched_contracts()
     months = list(rep.comparison.index)
     actual = actual_new_contracts(df, months[0], months[-1])
